@@ -2,6 +2,8 @@
 
 Building with AI + crypto.
 
-Testing AI tools, on-chain apps and crypto cards, and sharing what actually works.
+I test AI tools, on-chain apps and crypto cards, and share what actually works.
 
-- X: [@sovweb3](https://x.com/sovweb3)
+Currently building small finance tools for real life: [Passo Certo](https://github.com/Sovweb3/passo-certo), [Quanto Volta](https://github.com/Sovweb3/quanto-volta) and [Fluxo PF PJ](https://github.com/Sovweb3/fluxo-pf-pj).
+
+Find me on X: [@sovweb3](https://x.com/sovweb3)
